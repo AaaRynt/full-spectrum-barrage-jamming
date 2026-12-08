@@ -1,2 +1,7 @@
 .DS_Store
 node_modules
+dist
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
