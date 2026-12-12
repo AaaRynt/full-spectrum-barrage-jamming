@@ -1,0 +1,78 @@
+[
+  { "property": "--tno-color-bg", "value": "#061016", "origin": "TNO T1 / W1" },
+  { "property": "--tno-color-panel", "value": "#0A171F", "origin": "TNO W1" },
+  { "property": "--tno-color-raised", "value": "#10242C", "origin": "TNO W1" },
+  { "property": "--tno-color-inset", "value": "#08131A", "origin": "TNO W1" },
+  {
+    "property": "--tno-color-accent",
+    "value": "#59C7C2",
+    "origin": "TNO S1 / T2"
+  },
+  { "property": "--tno-color-text", "value": "#B2C9C2", "origin": "TNO S1" },
+  { "property": "--tno-color-strong", "value": "#E0EFEB", "origin": "TNO W1" },
+  { "property": "--tno-color-muted", "value": "#91ACAE", "origin": "TNO W1" },
+  { "property": "--tno-color-rule", "value": "#29454D", "origin": "TNO W1" },
+  {
+    "property": "--tno-color-control-border",
+    "value": "#50838B",
+    "origin": "TNO W1"
+  },
+  { "property": "--tno-archive-tint", "value": "#29433F", "origin": "TNO W6" },
+  { "property": "--tno-crt-rim-color", "value": "#030507", "origin": "TNO W5" },
+  { "property": "--video-rule", "value": "2px", "origin": "1080p video" },
+  {
+    "property": "--video-inset-x",
+    "value": "112px",
+    "origin": "1080p video safe area"
+  },
+  {
+    "property": "--video-inset-y",
+    "value": "92px",
+    "origin": "1080p video safe area"
+  },
+  {
+    "property": "--video-scanline-opacity",
+    "value": "0.012",
+    "origin": "Reduced TNO W5 static CRT overlay for scaled video"
+  },
+  {
+    "property": "--actor-pla",
+    "value": "#F09495",
+    "origin": "Editorial PLA identity"
+  },
+  {
+    "property": "--actor-rus",
+    "value": "#D56D72",
+    "origin": "Editorial Russian regular forces identity"
+  },
+  {
+    "property": "--actor-nato",
+    "value": "#79A8D9",
+    "origin": "TNO W2 import blue adapted for NATO"
+  },
+  {
+    "property": "--actor-usa",
+    "value": "#79A8D9",
+    "origin": "Editorial US forces identity"
+  },
+  {
+    "property": "--actor-jpn",
+    "value": "#8FB5EB",
+    "origin": "Editorial JPN identity when fighting with the coalition"
+  },
+  {
+    "property": "--tno-source-ideology-fascism",
+    "value": "#5A2D23",
+    "origin": "TNO S16 ideology palette, used for Tupolev-aligned nameplates"
+  },
+  {
+    "property": "--actor-civil",
+    "value": "#A4ADB2",
+    "origin": "Editorial civilians and infrastructure"
+  },
+  {
+    "property": "--actor-donaldson",
+    "value": "#C4DEFC",
+    "origin": "Editorial Donaldson person marker"
+  }
+]
